@@ -75,4 +75,10 @@ ghdl ‐r adder_tb
 ### Generate coverage report
 gcov ‐s ./ adder.vhdl
 
-### Run VHDL-RC
+### Install VHDL-RC https://github.com/Linty-Services/VHDL-RC/wiki
+
+### Build sonar-coverage-ghdl.jar plugin from this github repository
+
+### Place the plugin into extension/plugins folder of VHDL-RC distribution
+
+### Run your first analyis by using rc-scanner on adder project
