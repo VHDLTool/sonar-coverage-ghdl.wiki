@@ -81,4 +81,7 @@ gcov ‐s ./ adder.vhdl
 
 ### Place the plugin into extension/plugins folder of VHDL-RC distribution
 
-### Run your first analyis by using rc-scanner on adder project
+### Run the following command from adder project base directory to launch the analysis:
+```console
+rc-scanner
+```
