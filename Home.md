@@ -74,3 +74,5 @@ ghdl ‐r adder_tb
 
 ### Generate coverage report
 gcov ‐s ./ adder.vhdl
+
+### Run VHDL-RC
