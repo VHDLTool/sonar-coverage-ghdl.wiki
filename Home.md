@@ -1,5 +1,6 @@
 _Installation of GCC sources._
 _Sources are copied inside /usr/src/gcc‐7/_
+
 sudo apt‐get install gcc‐7‐source
 
 _Extract GCC sources_
