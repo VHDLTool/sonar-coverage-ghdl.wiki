@@ -1,3 +1,5 @@
+## Ghdl installation
+
 ### _Installation of GCC sources. Sources are copied inside /usr/src/gcc‐7/_
 
 sudo apt‐get install gcc‐7‐source
@@ -55,9 +57,9 @@ cd ..
 make ghdllib
 sudo make install
 
-### Code analysis with coverage support
+## Code analysis with coverage support
 
-### Download Adder project from github
+### Download Adder project from https://github.com/Linty-Services/adder
 
 ghdl ‐a  ‐Wc,‐fprofile‐arcs ‐Wc,‐ftest‐coverage adder.vhdl
 
