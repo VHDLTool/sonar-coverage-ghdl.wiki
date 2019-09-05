@@ -54,3 +54,21 @@ make ‐j2 && sudo make install
 cd ..
 make ghdllib
 sudo make install
+
+### Code analysis with coverage support
+
+### Download Adder project from github
+
+ghdl ‐a  ‐Wc,‐fprofile‐arcs ‐Wc,‐ftest‐coverage adder.vhdl
+
+### Code analysis without coverage (for testbench for example)
+ghdl ‐a  adder_tb.vhdl
+
+### Code elaboration
+ghdl ‐e ‐Wl,‐lgcov adder_tb
+
+### Testbench run
+ghdl ‐r adder_tb
+
+### Generate coverage report
+gcov ‐s ./ adder.vhdl
