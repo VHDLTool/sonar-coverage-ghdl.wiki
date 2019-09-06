@@ -38,7 +38,7 @@ sudo apt‐get install zlib1g‐dev
 cd ghdl
 mkdir build
 cd build
-../configure ‐‐with‐gcc=/usr/src/gcc‐7/gcc‐7.3.0 ‐-prefix=/usr/local
+../configure ‐‐with‐gcc=/usr/src/gcc‐7/gcc‐7.4.0 ‐-prefix=/usr/local
 sudo make copy‐sources
 mkdir gcc‐objs
 cd gcc‐objs
