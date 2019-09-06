@@ -19,3 +19,5 @@ gcov ‐s ./ adder.vhdl
 
 ### Generate coverage report (condition coverage)
 gcov -b ./ adder.vhdl
+
+Coverage results will be stored into .gcov file.
