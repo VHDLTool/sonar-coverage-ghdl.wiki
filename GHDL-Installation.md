@@ -1,5 +1,7 @@
 ## Ghdl installation
 
+Requirement : Ubuntu 18.04
+
 ### _Installation of GCC sources. Sources are copied inside /usr/src/gcc‐7/_
 
 sudo apt‐get install gcc‐7‐source
