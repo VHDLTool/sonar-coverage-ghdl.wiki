@@ -2,6 +2,7 @@
 
 Download Adder project from https://github.com/Linty-Services/adder
 
+### Code analysis with coverage support
 ghdl ‐a  ‐Wc,‐fprofile‐arcs ‐Wc,‐ftest‐coverage adder.vhdl
 
 ### Code analysis without coverage (for testbench for example)
