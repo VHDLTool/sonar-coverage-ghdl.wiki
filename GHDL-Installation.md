@@ -17,7 +17,7 @@ sudo apt‐get install texinfo
 
 cd /usr/src/gcc‐7/gcc‐7.4.0
 
-### _Download in this folder isl-0.16.1.tar.bz2, mpc-1.0.3.tar.gz, mpfr-3.1.4.tar.bz2 and gmp-6.1.0.tar.bz2 from URL https://gcc.gnu.org/pub/gcc/infrastructure/_
+Download in this folder isl-0.16.1.tar.bz2, mpc-1.0.3.tar.gz, mpfr-3.1.4.tar.bz2 and gmp-6.1.0.tar.bz2 from URL https://gcc.gnu.org/pub/gcc/infrastructure/
 
 ./contrib/download_prerequisites
 
