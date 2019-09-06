@@ -55,7 +55,7 @@ make ‐j2 && sudo make install
 
 ### _Build GHDL_
 
-cd..
+cd ..
 
 make ghdllib
 
