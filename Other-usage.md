@@ -22,6 +22,8 @@ firefox ../report/index.html
 
 sudo apt-get install gcovr
 
+## Run this command line from adder project base directory to generate HTML report
+
 gcovr -r . --xml-pretty -o adder_tb.xml
 
 ![](https://github.com/Linty-Services/sonar-coverage-ghdl/blob/master/Cobertura-xml-report.png)
