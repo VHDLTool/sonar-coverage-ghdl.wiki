@@ -18,7 +18,8 @@ firefox ../rapport/index.html
 
 ## XML Cobertura gcovr report
 
-Install gcovr
+## Install gcovr
+
 sudo apt-get install gcovr
 
 gcovr -r . --xml-pretty -o adder_tb.xml
