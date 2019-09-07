@@ -61,4 +61,4 @@ make ghdllib
 
 sudo make install
 
-[Get gcov results](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Gcov-results)
+Next step [Get gcov results](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Gcov-results)
