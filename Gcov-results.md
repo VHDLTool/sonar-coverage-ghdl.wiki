@@ -22,7 +22,7 @@ gcov -b ./ adder.vhdl
 
 Coverage results will be stored into .gcov file. 
 
-Use sonar-coverage-ghdl to dashboard the results on Sonarqube.
+Use sonar-coverage-ghdl plugin to dashboard the results on Sonarqube.
 For more information see [Run an analysis](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Run-Analysis) or 
 [Other usage, HTML, xml reports](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Other-usage)
 
