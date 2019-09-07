@@ -4,7 +4,7 @@
 
 sudo apt-get install lcov
 
-## Run these command line into adder project base directory 
+## Run these command line from adder project base directory to generate HTML report
 
 gcov -o adder.gcno adder.vhdl
 
