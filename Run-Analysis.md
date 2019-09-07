@@ -9,3 +9,5 @@ Run the following command from [adder](https://github.com/Linty-Services/adder) 
 ```console
 rc-scanner
 ```
+
+![](https://github.com/Linty-Services/sonar-coverage-ghdl/blob/master/Linty-dashboard.png)
