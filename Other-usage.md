@@ -22,3 +22,5 @@ Install gcovr
 sudo apt-get install gcovr
 
 gcovr -r . --xml-pretty -o adder_tb.xml
+
+![](https://github.com/Linty-Services/sonar-coverage-ghdl/blob/master/Cobertura-xml-report.png)
