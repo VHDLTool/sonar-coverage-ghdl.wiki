@@ -10,4 +10,4 @@ genhtml -o ../rapport -t "couverture de code des tests" rapport.info
 
 firefox ../rapport/index.html
 
-![](file:///Users/linty/Desktop/lcov-results.png)
+![](file:https://github.com/Linty-Services/sonar-coverage-ghdl/lcov-results.png)
