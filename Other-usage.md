@@ -8,11 +8,11 @@ sudo apt-get install lcov
 
 gcov -o adder.gcno adder.vhdl
 
-lcov --directory . -c -o apport.info
+lcov --directory . -c -o report.info
 
-genhtml -o ../rapport -t "couverture de code des tests" rapport.info
+genhtml -o ../report -t "code coverage" report.info
 
-firefox ../rapport/index.html
+firefox ../report/index.html
 
 ![](https://github.com/Linty-Services/sonar-coverage-ghdl/blob/master/lcov-results.png)
 
