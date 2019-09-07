@@ -1,4 +1,4 @@
-## Html report generation
+## HTML report generation
 
 ## Install lcov and genhtml
 
