@@ -4,45 +4,42 @@ Requirement : Ubuntu 18.04
 
 ### _Installation of GCC sources. Sources are copied inside /usr/src/gcc‐7/_
 
-sudo apt‐get install gcc‐7‐source
+`sudo apt-get install gcc‐7‐source`
 
 ### _Extract GCC sources_
 
-cd /usr/src/gcc‐7/
-sudo tar xvf gcc‐7.4.0.tar.xz
+`cd /usr/src/gcc‐7/`    
+`sudo tar xvf gcc‐7.4.0.tar.xz`
 
 ### _Dependency for GCC_
 
-sudo apt‐get install texinfo
+`sudo apt‐get install texinfo`   
+`cd /usr/src/gcc‐7/gcc‐7.4.0`   
+`./contrib/download_prerequisites` or Download in this folder isl-0.16.1.tar.bz2, mpc-1.0.3.tar.gz, mpfr-3.1.4.tar.bz2 and gmp-6.1.0.tar.bz2 from URL https://gcc.gnu.org/pub/gcc/infrastructure/
 
-cd /usr/src/gcc‐7/gcc‐7.4.0
-
-Download in this folder isl-0.16.1.tar.bz2, mpc-1.0.3.tar.gz, mpfr-3.1.4.tar.bz2 and gmp-6.1.0.tar.bz2 from URL https://gcc.gnu.org/pub/gcc/infrastructure/
-
-./contrib/download_prerequisites
 
 ### _Download GHDL_
 
-git clone "https://github.com/ghdl/ghdl.git" ghdl
+`git clone "https://github.com/ghdl/ghdl.git" ghdl`
 
 ### _Download GNAT (GHDL dependency)_
 
-sudo apt‐get install gnat
+`sudo apt‐get install gnat`
 
 ### _Download zlib (GHDL dependency)_
 
-sudo apt‐get install zlib1g‐dev
+`sudo apt‐get install zlib1g‐dev`
 
 ### _Configure GHDL_
-
+```
 cd ghdl
 mkdir build
 cd build
-../configure ‐‐with‐gcc=/usr/src/gcc‐7/gcc‐7.4.0 ‐-prefix=/usr/local
+../configure --with-gcc=/usr/src/gcc-7/gcc-7.4.0 --prefix=/usr/local
 sudo make copy‐sources
 mkdir gcc‐objs
 cd gcc‐objs
-
+```
 ### _Configure GCC with this command line_
 
 /usr/src/gcc‐7/gcc‐7.4.0/configure ‐‐prefix=/usr/local ‐‐enable‐
