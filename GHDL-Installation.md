@@ -54,8 +54,10 @@ cd gcc‐objs
 ```
 cd ..
 make ghdllib
+sudo make install.vhdllib
+make ghdllib
 sudo make install
 ```
-
+FIXME: the first make ghdlib seems to trigger warnings about missing libraries. This seems to be solve by sudo make install.vhdllib which is strange
 
 Next step [Get gcov results](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Gcov-results)
