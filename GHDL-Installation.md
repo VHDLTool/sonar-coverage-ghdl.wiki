@@ -2,7 +2,8 @@
 
 Requirement : Ubuntu 18.04
 
-### _Installation of GCC sources. Sources are copied inside /usr/src/gcc‐7/_
+### _Installation of GCC sources. 
+Sources are copied inside /usr/src/gcc‐7/_
 
 `sudo apt-get install gcc‐7‐source`
 
@@ -42,22 +43,19 @@ cd gcc‐objs
 ```
 ### _Configure GCC with this command line_
 
-/usr/src/gcc‐7/gcc‐7.4.0/configure ‐‐prefix=/usr/local ‐‐enable‐
-languages=c,vhdl ‐‐disable‐bootstrap ‐‐disable‐lto ‐‐
-disable‐multilib ‐‐disable‐libssp ‐‐disable‐libgomp ‐‐disable‐libquadmath
+`/usr/src/gcc-7/gcc-7.4.0/configure --prefix=/usr/local --enable-languages=c,vhdl --disable-bootstrap --disable-lto --disable-multilib --disable-libssp --disable-libgomp --disable-libquadmath`
 
 ### _Build GCC_
 
-make ‐j2 && sudo make install
+`make -j2 && sudo make install`
 
 ### _Build GHDL_
 
+```
 cd ..
-
 make ghdllib
-
 sudo make install
-
+```
 
 
 Next step [Get gcov results](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Gcov-results)
