@@ -10,9 +10,9 @@ All .gcov files present in the project directory will be analysed. The results w
 
 More information
   
-1. [Install Ghdl](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/GHDL-Installation)  
-2. [Get gcov results](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Gcov-results)
-3. [Run an analysis](https://github.com/Linty-Services/sonar-coverage-ghdl/wiki/Run-Analysis)
+1. [Install Ghdl](GHDL-Installation)  
+2. [Get gcov results](Gcov-results)
+3. [Run an analysis](Run-Analysis)
 
 ## License  
 Copyright 2018-2019 Linty Services    
