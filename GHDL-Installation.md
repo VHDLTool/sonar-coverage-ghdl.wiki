@@ -36,7 +36,7 @@ cd ghdl
 mkdir build
 cd build
 ../configure --with-gcc=/usr/src/gcc-7/gcc-7.4.0 --prefix=/usr/local
-sudo make copy‐sources
+sudo make copy-sources
 mkdir gcc‐objs
 cd gcc‐objs
 ```
