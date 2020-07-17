@@ -4,12 +4,12 @@ Requirement : Ubuntu 18.04
 
 ### _Installation of GCC sources. Sources are copied inside /usr/src/gcc‐7/_
 
-sudo apt‐get install gcc‐7‐source
+`sudo apt install gcc‐7‐source`
 
 ### _Extract GCC sources_
 
-cd /usr/src/gcc‐7/
-sudo tar xvf gcc‐7.4.0.tar.xz
+`cd /usr/src/gcc‐7/` \
+`sudo tar xvf gcc‐7.4.0.tar.xz`
 
 ### _Dependency for GCC_
 
