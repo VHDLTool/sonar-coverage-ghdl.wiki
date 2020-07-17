@@ -30,35 +30,31 @@ Download in this folder isl-0.16.1.tar.bz2, mpc-1.0.3.tar.gz, mpfr-3.1.4.tar.bz2
 
 ### _Download zlib (GHDL dependency)_
 
-sudo apt‐get install zlib1g‐dev
+`sudo apt‐get install zlib1g‐dev`
 
 ### _Configure GHDL_
 
-cd ghdl
-mkdir build
-cd build
-../configure ‐‐with‐gcc=/usr/src/gcc‐7/gcc‐7.4.0 ‐-prefix=/usr/local
-sudo make copy‐sources
-mkdir gcc‐objs
-cd gcc‐objs
+`cd ghdl`
+`mkdir build`
+`cd build`
+`../configure ‐‐with‐gcc=/usr/src/gcc‐7/gcc‐7.5.0 ‐-prefix=/usr/local`
+`sudo make copy‐sources`
+`mkdir gcc‐objs`
+`cd gcc‐objs`
 
 ### _Configure GCC with this command line_
 
-/usr/src/gcc‐7/gcc‐7.4.0/configure ‐‐prefix=/usr/local ‐‐enable‐
-languages=c,vhdl ‐‐disable‐bootstrap ‐‐disable‐lto ‐‐
-disable‐multilib ‐‐disable‐libssp ‐‐disable‐libgomp ‐‐disable‐libquadmath
+`/usr/src/gcc‐7/gcc‐7.5.0/configure ‐‐prefix=/usr/local ‐‐enable‐languages=c,vhdl ‐‐disable‐bootstrap ‐‐disable‐lto ‐‐disable‐multilib ‐-disable‐libssp ‐‐disable‐libgomp ‐‐disable‐libquadmath`
 
 ### _Build GCC_
 
-make ‐j2 && sudo make install
+`make ‐j2 && sudo make install`
 
 ### _Build GHDL_
 
-cd ..
-
-make ghdllib
-
-sudo make install
+`cd ..`
+`make ghdllib`
+`sudo make install`
 
 
 
