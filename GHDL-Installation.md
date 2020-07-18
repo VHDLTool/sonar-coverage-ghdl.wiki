@@ -34,13 +34,13 @@ Download and extract in this folder isl-0.16.1.tar.bz2, mpc-1.0.3.tar.gz, mpfr-3
 
 ### _Configure GHDL_
 
-`cd ghdl`
-`mkdir build`
-`cd build`
-`../configure ‐‐with‐gcc=/usr/src/gcc‐7/gcc‐7.5.0 ‐-prefix=/usr/local`
-`sudo make copy‐sources`
-`mkdir gcc‐objs`
-`cd gcc‐objs`
+`cd ghdl` \
+`mkdir build` \
+`cd build` \
+`../configure ‐‐with‐gcc=/usr/src/gcc‐7/gcc‐7.5.0 ‐-prefix=/usr/local` \
+`sudo make copy‐sources` \
+`mkdir gcc‐objs` \
+`cd gcc‐objs` \
 
 ### _Configure GCC with this command line_
 
